@@ -1,6 +1,24 @@
 {
   "episodes": [
     {
+      "date": "2026-11-30",
+      "title": "Your morning briefing",
+      "summary": "Here's today's teaser, Zach: an AI ran a chemistry lab for two weeks, did everything right, and still lost the game because of one mislabeled bottle of zinc.\n\nGood morning, Zach! This is T L D L, it's Monday, November 30th, and we've got a full slate. We've got a legal brawl between Apple and...",
+      "notes_html": "<p><b>Weather:</b> high 42F, low 34F, light drizzle.</p><h3>TLDR TECH (2026-11-30)</h3><ul><li><a href=\"https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/\">Cryptographers form review group in the midst of rumors over encryption discoveries</a></li><li><a href=\"https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices\">OpenAI Says Apple Pressured Suppliers to Shun Its Devices</a></li><li><a href=\"https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/\">Samsung will reportedly reveal its first humanoid robot at CES</a></li><li><a href=\"https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/\">Can Claude Work in a Lab?</a></li><li><a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">Code-driven AI illustrations are more useful than images from dedicated image models</a></li><li><a href=\"https://jonathannen.com/cold-cases/\">How effective are Cold Reads for Agentic Review?</a></li><li><a href=\"https://danni763618.typeform.com/to/H1tYViME\">Become a founding member of TLDR's community (2 minute form)</a></li><li><a href=\"https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html\">Contra Scott on SURA</a></li><li><a href=\"https://tldr.tech/community/t/what-have-you-stopped-paying-for-because-of-ai\">What have you stopped paying for because of AI? (TLDR Community)</a></li><li><a href=\"https://www.lisnewsletter.com/p/technology-isnt-destiny\">Technology Isn't Destiny</a></li><li><a href=\"https://www.oliviali.me/freebiotics\">Freebiotics</a></li><li><a href=\"https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\">Intel faced a choice: Give Trump 10% or face the consequences</a></li><li><a href=\"https://danilafe.com/blog/verifiable_language/\">So You Want to Build a Mainstream Formally Verifiable Language</a></li><li><a href=\"https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking\">Which Cryptographic Algorithms Survive AI? A Risk Ranking</a></li><li><a href=\"https://www.nijho.lt/post/designing-functions-for-ai/\">Designing functions for AI isn't the same as designing them for humans \ud83d\udd27</a></li><li><a href=\"https://lethain.com/independent-reproduction-of-results/\">Shaping the industry through independent reproduction of results within our companies</a></li></ul>",
+      "file": "episodes/2026-11-30.mp3",
+      "bytes": 3238272,
+      "seconds": 539,
+      "published": "2026-11-30T06:45:34.489083-05:00",
+      "opening": "Here's today's teaser, Zach: an AI ran a chemistry lab for two weeks, did everything right, and still lost the game because of one mislabeled bottle of zinc.",
+      "closing": "That's the show, Zach. Jacket on for the cold, a small umbrella in the car just in case, and give yourself a little extra time for the gray drive. Here's my closing joke. I'd tell you a chemistry joke",
+      "picks": {
+        "greeting": "Open with a one-line teaser of the most interesting story, then greet him properly.",
+        "tone": "energetic, like a sports desk covering tech",
+        "transition": "Lead each story with why it matters, then the facts.",
+        "signoff": "End with a light joke and a sign-off."
+      }
+    },
+    {
       "date": "2026-11-29",
       "title": "Rain Tonight and Agents Behaving Badly",
       "summary": "Good morning, Zach. This is T L D L, it's Sunday, November 29th, and here's where things stand. Nothing requires your attention before coffee. There's a lot of news, though, and I've sorted it so you don't have to.\n\nLet's start outside. Auburn Hills is heading for a high of 46 and a low of 35, and...",
@@ -233,28 +251,10 @@
         "transition": "Use short reactions between stories (a quick opinion, a question, a raised eyebrow) as transitions.",
         "signoff": "End with a one-line recap of the single thing worth remembering today."
       }
-    },
-    {
-      "date": "2026-11-16",
-      "title": "A Quiet Monday Start With Big Headlines",
-      "summary": "Zach, good morning. I've had my coffee, I'm settled in, and there's no rush. It's Monday, November 16th, and this is T L D L. Let's ease into the week together.\n\nFirst, the weather. The forecast didn't come through this morning, so I don't have a high, a low, or any word on rain or wind for Auburn...",
-      "notes_html": "<h3>TLDR TECH (2026-11-16)</h3><ul><li><a href=\"https://www.cnbc.com/2026/11/16/nvidia-jensen-huang-return-tech.html\">Tech world's calls for Jensen Huang to return to Nvidia are growing</a></li><li><a href=\"https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan\">Apple Bets on Siri AI Apps as the Main Draw for Its Smart Glasses</a></li><li><a href=\"https://konvoy.beehiiv.com/p/one-proton-away\">One Proton Away</a></li><li><a href=\"https://www.bloomberg.com/news/articles/2026-11-14/spacex-to-attempt-first-full-recovery-of-new-starship-rocket\">SpaceX Catches Starship in Midair at Texas Site After Space Trip</a></li><li><a href=\"https://alfonsocampodonico.com/posts/making-a-programming-language\">Making a programming language</a></li><li><a href=\"https://claude.com/resources/articles/building-always-on-agents\">Building always-on agents</a></li><li><a href=\"https://danni763618.typeform.com/to/H1tYViME\">Become a founding member of TLDR's AI community (2 minute form)</a></li><li><a href=\"https://www.dwarkesh.com/p/rsi\">The avalanche that hit math is coming for AI development</a></li><li><a href=\"https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate\">AI, work from home, and the young-graduate job market</a></li><li><a href=\"https://www.bloomberg.com/news/articles/2026-11-13/china-fires-researchers-after-child-dies-in-gene-editing-trial\">China Fires Researchers After Child Dies in Gene-Editing Trial</a></li><li><a href=\"https://johnhempton.substack.com/p/ai-and-hiring-bad-for-employees-bad\">AI and hiring: bad for employees, bad for employers</a></li><li><a href=\"https://www.cnet.com/health/apple-launches-ai-health-app-study/\">Apple Launches New App to Study How People Use AI for Health</a></li><li><a href=\"https://blog.cosmos-institute.org/p/recursive-self-improvement\">Recursive, Self, Improvement</a></li><li><a href=\"https://benjamintodd.substack.com/p/ai-trend-extrapolation\">Trend extrapolation gets us to AGI in 1-4 years</a></li><li><a href=\"https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/\">Tesla opens Cybercab pre-orders \u2018for personal use,' with geo restrictions and a $299 monthly fee</a></li></ul><h3>IBM</h3><ul><li><a href=\"https://newsroom.ibm.com/2026-11-12-ibm-announces-winner-of-sports-tech-startup-prize-challenge-at-web-summit-lisbon-2026\">IBM Announces Winner of Sports Tech Startup Prize Challenge at Web Summit Lisbon 2026</a></li></ul>",
-      "file": "episodes/2026-11-16.mp3",
-      "bytes": 4366656,
-      "seconds": 545,
-      "published": "2026-11-16T06:45:32.797182-05:00",
-      "opening": "Zach, good morning. I've had my coffee, I'm settled in, and there's no rush. It's Monday, November 16th, and this is T L D L. Let's ease into the week together.",
-      "closing": "That's the morning, Zach. I'm closing the laptop on this one. Have a steady Monday.",
-      "picks": {
-        "greeting": "Open like a friend who has already had coffee and is easing you into the day.",
-        "tone": "calm and focused",
-        "transition": "Group related stories into themes and connect them, then handle one-offs quickly.",
-        "signoff": "End quietly and briefly, like closing a laptop."
-      }
     }
   ],
   "tldr_used": {
     "ai": "2026-11-27",
-    "tech": "2026-11-29"
+    "tech": "2026-11-30"
   }
 }
