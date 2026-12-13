@@ -1,0 +1,49 @@
+Slow Sunday, Overcast Sky, Big Stack
+
+Morning, Zach. I've had my coffee, I've got a blanket situation going, and I'm ready to ease into this with you. It's Sunday, December 13th, this is T L D L, and nobody needs to hurry anywhere. Let's start with the sky, then wade into the news.
+
+It's an overcast kind of Sunday in Auburn Hills. The gray settles in and stays there all day, so don't wait around for a sunrise moment. The sun comes up at 7:54, and you'll mostly have to take its word for it. Sunset is at 4:59, which is a very Michigan December way of saying the day is basically a long afternoon.
+
+Temperature-wise, the high is 50 and the low is 33. This morning you're in the mid 40s, around 44 to 47. Midday cools off to the low 40s. The afternoon stays between 41 and 45. By evening it drops to the mid 30s, around 35 to 37. Rain chances are tiny. Maybe 8 percent this morning, basically zero through the afternoon, and 2 percent tonight. The wind could gusts up to 16 miles an hour, so it'll feel a bit colder than the number suggests. My advice is a real jacket, skip the umbrella, and keep something warm handy if you're out after dark. 
+
+Now, the news. The A I newsletter hasn't put out a new issue yet. The latest was Friday's, and we already covered it. But the tech newsletter did show up with a Sunday edition, and it brought a lot of material. So pour a refill.
+
+Let's start with OpenAI, because it's the busiest name in the stack. The big headline is G P T 6.3 Astra. There's the announcement itself, a separate item about a persistent mode, and another report saying this release takes in sound and video input. That's three different angles on one launch, which is roughly what a launch day looks like now. Persistent mode sounds like it's meant to keep things going rather than starting fresh every time, though I'll wait for details before I get too excited.
+
+Then there's the math. OpenAI posted 12 math preprints, and one of them includes a Riemann claim. Yes, that Riemann. Separately, OpenAI is claiming a proof of Schanuel's conjecture. A mainstream piece in the mix says AI is upending mathematics as machines take on problems once reserved for humans. Mathematicians, I imagine, are having an interesting weekend. Claims are claims until people check them, but it's a bold way to end a week.
+
+Staying in the science lane, OpenAI also has a post on reconstructing molecular structures with AI. And from Google DeepMind, there's AlphaFold Kinome, which is about mapping the internal wiring of the cell. DeepMind also has work on easing power grid congestion. So the labs are using AI on cells and power lines now, which is the kind of unglamorous work I actually like.
+
+Speaking of unexpectedly big topics, there's a post called The Superhuman Era in Quantum Computing Theory. Superhuman is a big word. Related, there's a piece arguing Bitcoin needs to move off its current cryptography, called secp256k1, quickly. Zach, if that sounds familiar, it's the same neighborhood as the cryptography stories we've been hearing about all week.
+
+Now over to Anthropic, which has a lot of items today. Anthropic launched Claude Duet for paid users in 150 plus countries, and the headline says the waitlist is lifted. So if you were waiting by the door, it's open.
+
+They also published updates to their alignment and A I research and development risk assessments, building on the August risk report. Alongside that, there's a research piece called Understanding the acceleration in AI capabilities, and a working paper on recursive self-improvement and the pace of AI progress. There's also an Axios piece saying automated research is speeding up the AI model race. Put those together and the theme is pretty clear. Everyone's studying how fast this is going, and the studies keep arriving faster than the last one. 
+
+A few more Anthropic items. There's an analysis of what half a million people want from AI, which is a big survey-sized question. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom. And there's a spicy one, a Substack post with the headline claiming Dario Amodei wants to destroy open models through something called the TRACE Act. That's the author's framing, so take it as a take, not a verdict.
+
+One more model piece. Sebastian Raschka has a long post placing Anthropic's Model 7 in context, covering reasoning without a chain of thought, G P T 6 Astra, and the looped transformer hypothesis. Weekend reading, for a certain kind of weekend.
+
+Other labs and tools had a good week too. Meta has something called PSIVal, about measuring personal superintelligence over long horizons. That's a lot of syllables. Google released Gemini Transcribe 1, for accurate, robust transcription of real-world audio. Thinking Machines Lab has Inkling 2 Mini Base. The Allen Institute wrote about training the next Olmo with Google Cloud TPUs. And Grafana introduced Gavel 1, a decision model for observing your AI agents. That one is relevant to your day job, Zach, since watching what agents actually do is the less glamorous half of adopting them.
+
+On that note, there are two practical pieces about living with this stuff. Photoroom wrote about the good, the bad, and the ugly of their agentic coding factory. And a blogger posted, I use AI every day, I can't prove it's made me faster. Honestly, that title is the most honest sentence in the entire newsletter. 
+
+Now the money and policy side. Jensen Huang has a plan to stop Nvidia chip diversion, which is chips ending up where they're not supposed to. In a related story, sources say top Commerce Department officials believe Huang's clout with President Trump led the agency to slow export control probes involving China. I'll let those two sit next to each other and raise an eyebrow.
+
+OpenAI also set up its first mainland China subsidiary. Meanwhile, Axios reports that AI soft nationalization has hit a security clearance snag. And there's a resignation. Jeff Klingner resigned over Google's AI weapons reversal, and he's got a whole site explaining why.
+
+On the hardware side, SemiAnalysis forecasts a shift in AI chip packaging by 2030. A SpaceX inspired heat pump startup raised 320 million dollars to cool data centers. Every data center story now is secretly a plumbing story. And there's a reminder that OpenAI will not reveal its hardware device in 2026 as planned. Sam Altman says leaks could start to happen, which is a funny thing to announce about your own secret.
+
+Now the developer and security corner, which has some uncomfortable items. The Register reports GitLab was caught prompt-injecting its users with instructions to use its tools and follow rules. That's a fun one, because the thing we usually worry about attackers doing, a vendor apparently did to its own customers. Also, GitHub says a May breach copied 4,300 internal repositories. That's the kind of number that makes security teams quietly close their laptops.
+
+Some calmer news. There's a project on Safe C and Safe C++, checking memory safety at compile time. Discord is ditching Electron for a new Rust based client, which a lot of people have wanted for years. The RISC-V instruction set manuals were ratified as international I S O standards. And there's a write-up called Breaking HDCP 2 point x, Part 1, which is about keys found in the firmware. Part 1 means there's a Part 2 coming, naturally.
+
+In startups, Palantir alumni hit a 1.35 billion dollar valuation betting on what AI coding tools miss. Rogo announced its Series E and 100 million dollars in annual recurring revenue, building AI for finance. Oura completed its 625 million dollar purchase of AI doctor service Counsel Health. And Nasdaq is launching an issuer-centric venue for tokenized equities, so tokenization keeps creeping toward the mainstream.
+
+Then there's the road. Tesla's steering-wheel-free Cybercab has started giving rides in Miami. And Waymo shared a new Swiss Re study covering over 220 million miles, saying its safety advantage sharpened at commercial scale. Two driverless stories, two different levels of paperwork.
+
+A few for the lighter side. Paul Krugman has a post titled The World Is Moatless, which is a nice phrase for a rough time to be a business with a castle. Netflix outbid Amazon and Fox Univision for the U.S. rights to the 2030 and 2034 World Cups. And in space, Amazon booked 70 Terran R launches with Relativity Space.
+
+That's the tech stack. On the IBM front, nothing new in the last couple of days. Quiet on that side of the house, so you get a clean Sunday off from it.
+
+That's the show, Zach. Wear the jacket, leave the umbrella, and don't count on the sun. My small wish for you today is that you let some part of the day be completely unproductive and not feel one bit guilty about it. Talk tomorrow.
