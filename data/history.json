@@ -1,6 +1,24 @@
 {
   "episodes": [
     {
+      "date": "2026-12-14",
+      "title": "Snow Day Briefing, Plus a Quantum Forecast",
+      "summary": "Good morning, Zach. Here's where things stand. It's Monday, December 14th, this is T L D L, and there's a fair amount to cover, starting with the sky, because the sky has plans.\n\nToday is a snow day, and I mean a real one. The high is only 37 and the low is 30, so we're hovering right around...",
+      "notes_html": "<p><b>Weather:</b> high 37F, low 30F, heavy snow.</p><h3>TLDR TECH (2026-12-14)</h3><ul><li><a href=\"https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9\">OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push</a></li><li><a href=\"https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking\">Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday</a></li><li><a href=\"https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html\">Amazon's Fauna wants to build \u2018robots for everyone.' Its humanoids still have a way to go</a></li><li><a href=\"https://scottaaronson.blog/\">The Superhuman Era in Quantum Computing Theory</a></li><li><a href=\"https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/\">A Language For Nobody</a></li><li><a href=\"https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/\">AI cyberattacks will be good for software engineers</a></li><li><a href=\"https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa\">The World's Hardest Math Class Has a Brutal New Problem\u2014and AI Can't Solve It</a></li><li><a href=\"https://michaelrbock.com/most/\">The most interesting question in the world right now</a></li><li><a href=\"https://portablemarkdown.com/\">Portable Markdown (Website)</a></li><li><a href=\"https://safe-c-project.github.io/\">Memory safe C and C++ (Website)</a></li><li><a href=\"https://www.isambrooks.com/p/ais-unused-gigawatts\">AI's Unused Gigawatts</a></li><li><a href=\"https://genaipod.substack.com/p/migration-factory\">How long does a Rust rewrite take with AI?</a></li><li><a href=\"https://lethain.com/everything-that-hasnt-changed/\">Everything that hasn't changed</a></li><li><a href=\"https://science.caseyhandmer.com/alzheimers/\">I found dozens of re-used images in Alzheimer's papers</a></li></ul><h3>IBM</h3><ul><li><a href=\"https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade\">IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade</a></li><li><a href=\"https://newsroom.ibm.com/2026-12-10-ibm-and-red-hat-remediate-more-than-1,000-previously-unknown-vulnerabilities-in-push-to-secure-open-source-software\">IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software</a></li></ul>",
+      "file": "episodes/2026-12-14.mp3",
+      "bytes": 3900816,
+      "seconds": 650,
+      "published": "2026-12-14T06:45:31.697296-05:00",
+      "opening": "Good morning, Zach. Here's where things stand. It's Monday, December 14th, this is T L D L, and there's a fair amount to cover, starting with the sky, because the sky has plans.",
+      "closing": "That's the show, Zach. Take the extra time on the roads, wear the boots, and keep the umbrella at home, because that's not going to be the right tool for this job. Here's your closing joke. The foreca",
+      "picks": {
+        "greeting": "Open calm and understated, like a trusted chief of staff giving a quiet briefing.",
+        "tone": "curious and enthusiastic",
+        "transition": "Lead each story with why it matters, then the facts.",
+        "signoff": "End with a light joke and a sign-off."
+      }
+    },
+    {
       "date": "2026-12-13",
       "title": "Slow Sunday, Overcast Sky, Big Stack",
       "summary": "Morning, Zach. I've had my coffee, I've got a blanket situation going, and I'm ready to ease into this with you. It's Sunday, December 13th, this is T L D L, and nobody needs to hurry anywhere. Let's start with the sky, then wade into the news.\n\nIt's an overcast kind of Sunday in Auburn Hills. The...",
@@ -233,28 +251,10 @@
         "transition": "Group related stories into themes and connect them, then handle one-offs quickly.",
         "signoff": "End quietly and briefly, like closing a laptop."
       }
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Your morning briefing",
-      "summary": "Here's today's teaser, Zach: an AI ran a chemistry lab for two weeks, did everything right, and still lost the game because of one mislabeled bottle of zinc.\n\nGood morning, Zach! This is T L D L, it's Monday, November 30th, and we've got a full slate. We've got a legal brawl between Apple and...",
-      "notes_html": "<p><b>Weather:</b> high 42F, low 34F, light drizzle.</p><h3>TLDR TECH (2026-11-30)</h3><ul><li><a href=\"https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/\">Cryptographers form review group in the midst of rumors over encryption discoveries</a></li><li><a href=\"https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices\">OpenAI Says Apple Pressured Suppliers to Shun Its Devices</a></li><li><a href=\"https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/\">Samsung will reportedly reveal its first humanoid robot at CES</a></li><li><a href=\"https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/\">Can Claude Work in a Lab?</a></li><li><a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">Code-driven AI illustrations are more useful than images from dedicated image models</a></li><li><a href=\"https://jonathannen.com/cold-cases/\">How effective are Cold Reads for Agentic Review?</a></li><li><a href=\"https://danni763618.typeform.com/to/H1tYViME\">Become a founding member of TLDR's community (2 minute form)</a></li><li><a href=\"https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html\">Contra Scott on SURA</a></li><li><a href=\"https://tldr.tech/community/t/what-have-you-stopped-paying-for-because-of-ai\">What have you stopped paying for because of AI? (TLDR Community)</a></li><li><a href=\"https://www.lisnewsletter.com/p/technology-isnt-destiny\">Technology Isn't Destiny</a></li><li><a href=\"https://www.oliviali.me/freebiotics\">Freebiotics</a></li><li><a href=\"https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\">Intel faced a choice: Give Trump 10% or face the consequences</a></li><li><a href=\"https://danilafe.com/blog/verifiable_language/\">So You Want to Build a Mainstream Formally Verifiable Language</a></li><li><a href=\"https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking\">Which Cryptographic Algorithms Survive AI? A Risk Ranking</a></li><li><a href=\"https://www.nijho.lt/post/designing-functions-for-ai/\">Designing functions for AI isn't the same as designing them for humans \ud83d\udd27</a></li><li><a href=\"https://lethain.com/independent-reproduction-of-results/\">Shaping the industry through independent reproduction of results within our companies</a></li></ul>",
-      "file": "episodes/2026-11-30.mp3",
-      "bytes": 3238272,
-      "seconds": 539,
-      "published": "2026-11-30T06:45:34.489083-05:00",
-      "opening": "Here's today's teaser, Zach: an AI ran a chemistry lab for two weeks, did everything right, and still lost the game because of one mislabeled bottle of zinc.",
-      "closing": "That's the show, Zach. Jacket on for the cold, a small umbrella in the car just in case, and give yourself a little extra time for the gray drive. Here's my closing joke. I'd tell you a chemistry joke",
-      "picks": {
-        "greeting": "Open with a one-line teaser of the most interesting story, then greet him properly.",
-        "tone": "energetic, like a sports desk covering tech",
-        "transition": "Lead each story with why it matters, then the facts.",
-        "signoff": "End with a light joke and a sign-off."
-      }
     }
   ],
   "tldr_used": {
     "ai": "2026-12-11",
-    "tech": "2026-12-13"
+    "tech": "2026-12-14"
   }
 }
