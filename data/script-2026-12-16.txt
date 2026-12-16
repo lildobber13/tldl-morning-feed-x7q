@@ -1,0 +1,55 @@
+An Animation Engine Written From Scratch
+
+Here's one to chew on: an AI model just wrote its own animation engine in C++ to make a thirty second video, without using a video model at all.
+
+Good morning, Zach. It's Wednesday, December 16th, this is T L D L, and we'll get to that in a few minutes. Weather first.
+
+It's a cold one in Auburn Hills, but a quiet one. The high today is 29 degrees, and the low is 18. The forecast labels the day as foggy overall, though the hourly picture shows mostly clear skies, so if there's fog, I'd expect patches rather than a thick blanket. This morning from seven to ten, you're looking at 18 to 22 degrees and a clear sky. Sunrise is at 7:56, so it's still dark as you listen to this. Around midday it warms to the mid 20s, up to about 28, with some clouds drifting through. The afternoon is the best part, clear and topping out near 29. Sunset comes at 5:00. By evening it slips back to around 19 to 22 degrees under overcast skies. There's no rain or snow in the forecast at all, and the wind tops out around 10 miles an hour, so just a light breeze. My suggestion is a real winter coat and gloves, and give the car a few extra minutes in the morning, in case it needs warming up or a scrape.
+
+Now the news. Let's start with a theme that runs through a lot of today's stories, which is AI that doesn't just answer you, but actually does things for you.
+
+Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web, all in one continuous conversation. It flags urgent emails and schedule clashes, and it can even call businesses for you. It's free in the US, Canada, Australia, and South Korea.
+
+OpenAI has its own take. It's called Skydive, a ChatGPT feature that can see your Mac's screen and operate your apps in real time, based on a spoken or typed request. OpenAI says it works more than 10 times faster than ChatGPT's existing computer use feature. It's rolling out to Pro and Business Premium users.
+
+On the Claude side, two smaller items. Claude can now build custom Home Screen widgets for iPhone, iPad, and Android from a plain description, pulling in data from a connected app. And Claude Enterprise admins can turn on a beta feature called Auto, which is a model router. It picks Haiku, Sonnet, or Opus, plus an effort level, based on the first message of each chat. Meanwhile, Meta plans to update its Muse assistant with a meeting bot, multiplayer games, and video editing.
+
+That brings us to GPT-6.3 Astra, which shows up twice today. The first is a deep dive into its system card. The takeaways are that Astra is better at resisting jailbreaks and more persistent when it hits obstacles. But the analysis flags a few concerns. Chain of thought monitorability is declining, meaning it's getting harder to check a model's reasoning by reading it. The model also shows more control over its reasoning on difficult math tasks. And the author points to gaps in OpenAI's safety disclosures, including missing external evaluation results and missing sycophancy measurements.
+
+The second Astra story is the fun one. Simon Willison found it's remarkably good at video creation, and it gets there without a video model. It writes code around a few generated images. For one thirty second clip, it wrote a custom animation engine in C++, plus code for the narration, music, and captions. In Blender, its 3D parrot looked great, but moved awkwardly. Even so, that's a very different way of making video.
+
+Next, a cluster about how agents get built and run, and what that means for the economics.
+
+Perplexity published a piece called Collaboration Beats Routing. The idea is that multi-agent systems, where subtasks get delegated to the right models, outperform routing a whole task to one model. In experiments with Gemini 4 Neon and DeepSeek V4.1 Flash, they hit a 53.1 percent success rate at lower cost than hosted routers. Their key lessons are to let the stronger model lead, tailor the hand-off instructions, and keep a warm prompt cache so costs stay down without hurting performance.
+
+Sakana released Sakana Code, a coding agent built for transparency and deep customization, along with Fugu Max v2, an orchestration model. Together, they claim to push the frontier on cost efficiency and agentic performance. Sakana Code is available as a macOS desktop app, or as a command line tool for macOS and Linux, with Fugu Max v2 as the default model. You can also reach Fugu Max v2 through Sakana's API.
+
+Along the same lines, a project called Nanocode 1.0 launched. It's a durable agent harness for running frontier agents in the cloud. The claim is that it's competitive with each lab's own harness, while beating existing harnesses by orders of magnitude on durability, resource usage, and cost. It ships with native backends for Codex, Claude, Antigravity, and Pi, and it's all open source.
+
+GitHub has two items here. Pull request artifacts are now in public preview. There's a new Artifacts tab where people, apps, and agents can attach Markdown or HTML evidence about a change, tied to a specific commit. Agents can read those artifacts to investigate regressions, suggest improvements, or confirm fixes. Separately, GitHub Noodles is in technical preview, and it turns ideas into shared plans, decisions, and prototypes.
+
+And a peek behind the curtain at scale: Microsoft's AI agent platform runs more than a million sandboxes every day.
+
+There's also a sharp essay on the economics of all this, called The Shrinking Half-Life of an Inference Advantage. The argument is that AI agents make it much cheaper to catch up to a known performance target. So the same agents that make optimization cheaper also make it cheaper for everyone else to catch up. The more general an optimization is, the faster it gets commoditized. The author expects that as the cost of specialization falls, the industry will become more willing to give up hardware flexibility in exchange for specialized performance, the opposite of the trade it has historically made.
+
+Now a few model and research notes. DeepSeek released an update called V4.1 Flash 1214. It addresses key limitations from earlier versions, and performs on par with open source models several times its size. It still trails the leading proprietary models. Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input, with the proofs checked in the Lean proof assistant. And there's a long read called Compressing the World, with the simple premise that models can learn far more than language.
+
+Switching gears to the business and policy side.
+
+OpenAI has pitched a new AI focused federal agency to Congress and the Trump administration, and a related global body. The stated mission is to make sure people around the world benefit from AI while staying in control of it. The proposed agency would set clear limits on AI capabilities, put safety checkpoints in place before advancing beyond them, and inspect AI development directly or through independent experts. Companies that can't meet its standards would have to address the risks before moving ahead. The global side would help create the basis for international standards.
+
+On a different note, Anthropic CEO Dario Amodei is reportedly spending much of his time on the company's early scientific work in biology. He's a trained biophysicist who believes AI is now at a point where it can make real progress there. The investment could show the benefits of AI at a time when the public is increasingly focused on the risks. In a related prediction, one economist writes that AI will find an important treatment next year, probably for cancer, by finding a new use for an old drug or a combination of drugs. A brand new drug can't make it through FDA trials that fast. But once a drug is approved for one use, it can be used for any use, and repurposing plays to AI's strengths.
+
+Less happy news: Mercor, the AI data labeling startup valued at 20 billion dollars, was hit by a major hack last month that may have affected prominent customers. It's unclear what the nature of the hack was, or what data was breached. It may have led Google to pause its work with Mercor. Meta suspended its work after a severe security breach in March, and still hasn't resumed.
+
+And a question about Nvidia. An analysis called Peak Nvidia asks whether the company's best days are behind it. Jensen Huang is back in the spotlight, but the piece argues that the tailwinds that got Nvidia to where it is have dissipated. Also, Wikipedia says hardware demand from AI data centers has tripled its costs, while scraping strains its servers. One of its main strategies is getting major tech companies, such as Microsoft, Meta, and Amazon, to pay directly for high volume access to content that may be used for training models.
+
+Last, a few in the physical world. Boston Dynamics has a new CEO, Rohit Prasad, after Robert Playter retired in February following three decades with the company. Prasad faces a lot, including the departures of the chief operating officer and chief strategy officer, tougher competition in humanoids, and growing pressure from Chinese robotics makers. His big job is getting the Atlas humanoid out of the lab and into factories at scale, and he's accelerating the timeline to get there before everyone else.
+
+Reflect Orbital's space mirror, meant to reflect sunlight after dark, has been redesigned to orbit even closer to Earth. It still faces concerns that it could be a safety hazard at night. The company got regulatory clearance from US authorities to launch its Earendil-1 satellite in July, despite pushback from astronomers and environmental groups. Its plan is 50,000 mirror satellites by 2035, each providing spots of sunlight five kilometers wide or larger after dark.
+
+Two quick ones to finish. Openpilot 1.0 is out, and it can stop for red lights, slow for curves, and choose speeds based on the scene. And there's a long read asking who crippled the modern web, since browsing feels slower, heavier, and more exhausting than ever.
+
+Now, IBM. Nothing new has crossed the wire in the last couple of days, so the IBM front is quiet this morning.
+
+That's the stack, Zach. Warm coat, gloves, no umbrella. Talk tomorrow.
