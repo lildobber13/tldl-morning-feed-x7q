@@ -28,7 +28,7 @@ Cost: GitHub Actions, GitHub Pages, edge-tts, and the Gemini Developer API free 
 | `TLDR_TOPICS` | `ai,tech` | Comma list of TLDR newsletters (`ai`, `tech`, `webdev`, `infosec`, `product`, `founders`, ...) |
 | `TTS_VOICE` | `en-US-AndrewNeural` | Any edge-tts voice (try `en-US-AvaNeural`, `en-US-AriaNeural`, `en-GB-RyanNeural`) |
 | `TARGET_MINUTES` | `12` | Rough episode length |
-| `GEMINI_MODEL` | `gemini-2.5-flash` | Model used to write the script |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Model used to write the script |
 
 Other knobs (`LISTENER_NAME`, `PLACE`, `LAT`, `LON`, `KEEP_EPISODES`, `TTS_RATE`) are environment variables read at the top of `generate.py`.
 

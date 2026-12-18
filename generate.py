@@ -50,7 +50,7 @@ PLACE = env("PLACE", "Auburn Hills, Michigan")
 LAT = float(env("LAT", "42.6875"))
 LON = float(env("LON", "-83.2341"))
 TLDR_TOPICS = [t.strip() for t in env("TLDR_TOPICS", "ai,tech").split(",") if t.strip()]
-MODEL = env("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = env("GEMINI_MODEL", "gemini-3.5-flash-lite")
 VOICE = env("TTS_VOICE", "en-US-AndrewNeural")
 RATE = env("TTS_RATE", "+0%")
 TARGET_MINUTES = int(env("TARGET_MINUTES", "12"))
@@ -416,18 +416,39 @@ def write_script(prompt):
     if not api_key:
         sys.exit("GEMINI_API_KEY is not set.")
     client = genai.Client(api_key=api_key)
-    resp = client.models.generate_content(
-        model=MODEL,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT,
-            max_output_tokens=16384,
-            temperature=0.9,
-        ),
-    )
-    raw = (resp.text or "").strip()
+
+    candidates = []
+    for m in (MODEL, "gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"):
+        if m and m not in candidates:
+            candidates.append(m)
+
+    last_err = None
+    raw = ""
+    for model_name in candidates:
+        for attempt in range(2):
+            try:
+                log(f"Generating script with {model_name} (attempt {attempt + 1})...")
+                resp = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        system_instruction=SYSTEM_PROMPT,
+                        max_output_tokens=16384,
+                        temperature=0.9,
+                    ),
+                )
+                raw = (resp.text or "").strip()
+                if raw:
+                    break
+            except Exception as exc:  # noqa: BLE001
+                last_err = exc
+                log(f"{model_name} attempt {attempt + 1} failed: {exc}")
+                time.sleep(4 * (attempt + 1))
+        if raw:
+            break
+
     if not raw:
-        raise RuntimeError("Gemini returned an empty response.")
+        raise RuntimeError(f"All Gemini models failed: {last_err}")
     m = re.match(r"TITLE:\s*(.+?)\n+(.*)", raw, re.S)
     title, body = (m.group(1).strip(), m.group(2)) if m else ("Your morning briefing", raw)
     return clean_for_speech(title).rstrip("."), clean_for_speech(body)
