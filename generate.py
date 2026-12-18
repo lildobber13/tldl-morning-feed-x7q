@@ -496,27 +496,38 @@ def _gemini_tts(text, path):
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg not found on PATH for Gemini TTS MP3 encoding")
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(api_version="v1beta"))
     chunks = _chunk_text(text, max_chars=1600)
     pcm_parts = []
     params = (1, 2, 24000)  # nchannels, sampwidth, framerate
 
     for idx, chunk in enumerate(chunks, 1):
         log(f"Gemini TTS chunk {idx}/{len(chunks)} ({len(chunk)} chars)...")
-        resp = client.models.generate_content(
-            model=GEMINI_TTS_MODEL,
-            contents=f"Read the following podcast segment naturally and warmly at a steady morning-host pace:\n\n{chunk}",
-            config=types.GenerateContentConfig(
-                response_modalities=["AUDIO"],
-                speech_config=types.SpeechConfig(
-                    voice_config=types.VoiceConfig(
-                        prebuilt_voice_config=types.PrebuiltVoiceConfig(
-                            voice_name=GEMINI_TTS_VOICE,
-                        )
-                    )
-                ),
-            ),
-        )
+        resp = None
+        last_exc = None
+        for attempt in range(2):
+            try:
+                resp = client.models.generate_content(
+                    model=GEMINI_TTS_MODEL,
+                    contents=f"Read the following podcast segment naturally and warmly at a steady morning-host pace:\n\n{chunk}",
+                    config=types.GenerateContentConfig(
+                        response_modalities=["AUDIO"],
+                        speech_config=types.SpeechConfig(
+                            voice_config=types.VoiceConfig(
+                                prebuilt_voice_config=types.PrebuiltVoiceConfig(
+                                    voice_name=GEMINI_TTS_VOICE,
+                                )
+                            )
+                        ),
+                    ),
+                )
+                break
+            except Exception as exc:  # noqa: BLE001
+                last_exc = exc
+                log(f"Gemini TTS chunk {idx} attempt {attempt + 1} failed: {exc}")
+                time.sleep(3)
+        if resp is None:
+            raise last_exc
         audio_bytes = None
         for part in resp.candidates[0].content.parts:
             if getattr(part, "inline_data", None) and part.inline_data.data:
