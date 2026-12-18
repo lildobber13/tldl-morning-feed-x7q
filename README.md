@@ -5,18 +5,18 @@ A private daily podcast made for one person. Every morning around 6:45 AM ET it:
 1. pulls today's weather for Auburn Hills (Open-Meteo, free, no key)
 2. pulls the latest TLDR issues (AI and Tech by default), skipping sponsors and job ads
 3. pulls fresh IBM Newsroom items (says so when there is nothing new)
-4. has Claude write a brand new conversational script, with rotating opening, tone, transition and sign-off styles, and memory of recent episodes so it never repeats itself
+4. has Gemini write a brand new conversational script, with rotating opening, tone, transition and sign-off styles, and memory of recent episodes so it never repeats itself
 5. turns the script into audio with free Microsoft neural voices (edge-tts)
 6. publishes the MP3 and an RSS feed on GitHub Pages, which Apple Podcasts follows
 
-Cost: GitHub Actions, GitHub Pages and edge-tts are free. The only paid piece is the Claude API call, roughly one script per day (check current pricing for your model).
+Cost: GitHub Actions, GitHub Pages, edge-tts, and the Gemini Developer API free tier (1 request/day) are free.
 
 ## One-time setup (about 10 minutes)
 
 1. Create a new **public** GitHub repo (Pages is free for public repos). Upload everything in this folder, including the hidden `.github` folder.
 2. Repo **Settings > Pages**: Source "Deploy from a branch", branch `main`, folder `/docs`. Your site URL will be `https://<your-username>.github.io/<repo-name>`.
 3. Repo **Settings > Secrets and variables > Actions**:
-   - **Secrets** tab: add `ANTHROPIC_API_KEY` (from console.anthropic.com).
+   - **Secrets** tab: add `GEMINI_API_KEY` (from aistudio.google.com or Google Cloud).
    - **Variables** tab: add `BASE_URL` = your site URL from step 2, with no trailing slash.
 4. Repo **Actions > Daily TLDL > Run workflow**, tick "Rebuild today's episode", run it. It takes a few minutes. Check that `docs/feed.xml` and an MP3 appeared in the repo.
 5. On your iPhone: **Podcasts > Library > ... (top right) > Follow a Show by URL**, paste `BASE_URL/feed.xml`. Turn on automatic downloads for the show so each episode is waiting at 7:30.
@@ -28,7 +28,7 @@ Cost: GitHub Actions, GitHub Pages and edge-tts are free. The only paid piece is
 | `TLDR_TOPICS` | `ai,tech` | Comma list of TLDR newsletters (`ai`, `tech`, `webdev`, `infosec`, `product`, `founders`, ...) |
 | `TTS_VOICE` | `en-US-AndrewNeural` | Any edge-tts voice (try `en-US-AvaNeural`, `en-US-AriaNeural`, `en-GB-RyanNeural`) |
 | `TARGET_MINUTES` | `12` | Rough episode length |
-| `CLAUDE_MODEL` | `claude-sonnet-5-5` | Model used to write the script |
+| `GEMINI_MODEL` | `gemini-2.5-flash` | Model used to write the script |
 
 Other knobs (`LISTENER_NAME`, `PLACE`, `LAT`, `LON`, `KEEP_EPISODES`, `TTS_RATE`) are environment variables read at the top of `generate.py`.
 
@@ -37,7 +37,7 @@ Other knobs (`LISTENER_NAME`, `PLACE`, `LAT`, `LON`, `KEEP_EPISODES`, `TTS_RATE`
 ```
 pip install -r requirements.txt
 python generate.py --sources-only        # shows what was scraped, no API cost
-ANTHROPIC_API_KEY=... python generate.py --force --no-audio   # writes only the script
+GEMINI_API_KEY=... python generate.py --force --no-audio   # writes only the script
 ```
 
 ## Notes

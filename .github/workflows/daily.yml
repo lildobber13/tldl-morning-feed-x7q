@@ -46,12 +46,12 @@ jobs:
 
       - name: Build episode
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BASE_URL: ${{ vars.BASE_URL }}
           TLDR_TOPICS: ${{ vars.TLDR_TOPICS }}
           TTS_VOICE: ${{ vars.TTS_VOICE }}
           TARGET_MINUTES: ${{ vars.TARGET_MINUTES }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
           if [ "${{ inputs.force }}" = "true" ]; then
             python generate.py --force

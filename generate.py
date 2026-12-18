@@ -3,7 +3,7 @@
 
 Builds one personal podcast episode per day:
   1. gathers weather, TLDR newsletters and IBM newsroom items
-  2. has Claude write a fresh, conversational script
+  2. has Gemini write a fresh, conversational script
   3. turns the script into audio with free neural TTS
   4. updates an RSS feed (served by GitHub Pages) that Apple Podcasts follows
 
@@ -50,7 +50,7 @@ PLACE = env("PLACE", "Auburn Hills, Michigan")
 LAT = float(env("LAT", "42.6875"))
 LON = float(env("LON", "-83.2341"))
 TLDR_TOPICS = [t.strip() for t in env("TLDR_TOPICS", "ai,tech").split(",") if t.strip()]
-MODEL = env("CLAUDE_MODEL", "claude-sonnet-5-5")
+MODEL = env("GEMINI_MODEL", "gemini-2.5-flash")
 VOICE = env("TTS_VOICE", "en-US-AndrewNeural")
 RATE = env("TTS_RATE", "+0%")
 TARGET_MINUTES = int(env("TARGET_MINUTES", "12"))
@@ -304,7 +304,7 @@ def fetch_ibm(now):
 
 
 # --------------------------------------------------------------------------
-# Script writing (Claude API)
+# Script writing (Google Gemini API)
 # --------------------------------------------------------------------------
 
 GREETING_STYLES = [
@@ -409,16 +409,25 @@ def clean_for_speech(text):
 
 
 def write_script(prompt):
-    import anthropic
-    client = anthropic.Anthropic()
-    resp = client.messages.create(
+    from google import genai
+    from google.genai import types
+
+    api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
+    if not api_key:
+        sys.exit("GEMINI_API_KEY is not set.")
+    client = genai.Client(api_key=api_key)
+    resp = client.models.generate_content(
         model=MODEL,
-        max_tokens=8000,
-        
-        system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": prompt}],
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            system_instruction=SYSTEM_PROMPT,
+            max_output_tokens=16384,
+            temperature=0.9,
+        ),
     )
-    raw = "".join(b.text for b in resp.content if b.type == "text").strip()
+    raw = (resp.text or "").strip()
+    if not raw:
+        raise RuntimeError("Gemini returned an empty response.")
     m = re.match(r"TITLE:\s*(.+?)\n+(.*)", raw, re.S)
     title, body = (m.group(1).strip(), m.group(2)) if m else ("Your morning briefing", raw)
     return clean_for_speech(title).rstrip("."), clean_for_speech(body)
