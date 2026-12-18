@@ -509,7 +509,7 @@ def _gemini_tts(text, path):
             try:
                 resp = client.models.generate_content(
                     model=GEMINI_TTS_MODEL,
-                    contents=f"Read the following podcast segment naturally and warmly at a steady morning-host pace:\n\n{chunk}",
+                    contents=chunk,
                     config=types.GenerateContentConfig(
                         response_modalities=["AUDIO"],
                         speech_config=types.SpeechConfig(
