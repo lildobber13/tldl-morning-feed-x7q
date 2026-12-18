@@ -215,9 +215,10 @@ def parse_tldr(html_text):
     return items
 
 
-def fetch_tldr(now, history):
+def fetch_tldr(now, history, force=False):
     out = {}
     used = history.get("tldr_used", {})
+    today_str = f"{now:%Y-%m-%d}"
     for topic in TLDR_TOPICS:
         found = None
         for back in range(0, 5):
@@ -236,7 +237,7 @@ def fetch_tldr(now, history):
                 break
         if not found:
             out[topic] = {"topic": topic, "status": "no issue found in the last few days"}
-        elif used.get(topic) == found["issue_date"]:
+        elif used.get(topic) == found["issue_date"] and not (force and found["issue_date"] == today_str):
             out[topic] = {"topic": topic, "status": f"no new issue yet; latest is {found['issue_date']} and was already covered"}
         else:
             found["status"] = "ok"
@@ -547,6 +548,13 @@ def _gemini_tts(text, path):
 
 
 def synthesize(text, path):
+    try:
+        log("Synthesizing audio with Gemini TTS...")
+        _gemini_tts(text, path)
+        if path.exists() and path.stat().st_size > 20000:
+            return f"gemini-tts ({GEMINI_TTS_VOICE})"
+    except Exception as exc:  # noqa: BLE001
+        log(f"Gemini TTS failed: {exc}")
     for attempt in range(2):
         try:
             asyncio.run(_edge(text, path))
@@ -555,13 +563,6 @@ def synthesize(text, path):
         except Exception as exc:  # noqa: BLE001
             log(f"edge-tts attempt {attempt + 1} failed: {exc}")
         time.sleep(3)
-    try:
-        log("Trying Gemini TTS...")
-        _gemini_tts(text, path)
-        if path.exists() and path.stat().st_size > 20000:
-            return f"gemini-tts ({GEMINI_TTS_VOICE})"
-    except Exception as exc:  # noqa: BLE001
-        log(f"Gemini TTS failed: {exc}")
     log("Falling back to gTTS (less natural voice).")
     from gtts import gTTS
     gTTS(text, lang="en", tld="com").save(str(path))
@@ -666,13 +667,13 @@ def prune(history):
 # --------------------------------------------------------------------------
 
 
-def gather(now, history):
+def gather(now, history, force=False):
     try:
         weather = fetch_weather()
     except Exception as exc:  # noqa: BLE001
         log(f"Weather failed: {exc}")
         weather = None
-    tldr = fetch_tldr(now, history)
+    tldr = fetch_tldr(now, history, force=force)
     try:
         ibm = fetch_ibm(now)
     except Exception as exc:  # noqa: BLE001
@@ -700,7 +701,7 @@ def main():
             log("Too early in Eastern time (daylight saving double-cron). Skipping.")
             return
 
-    weather, tldr, ibm = gather(now, history)
+    weather, tldr, ibm = gather(now, history, force=args.force)
     if args.sources_only:
         print(json.dumps({"weather": weather, "tldr": tldr, "ibm": ibm}, indent=2, default=str))
         return

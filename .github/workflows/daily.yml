@@ -39,6 +39,9 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+
       - run: pip install -r requirements.txt
 
       - name: Make cover art
@@ -52,6 +55,8 @@ jobs:
           TTS_VOICE: ${{ vars.TTS_VOICE }}
           TARGET_MINUTES: ${{ vars.TARGET_MINUTES }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+          GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
         run: |
           if [ "${{ inputs.force }}" = "true" ]; then
             python generate.py --force
