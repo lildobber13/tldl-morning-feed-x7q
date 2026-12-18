@@ -53,6 +53,8 @@ TLDR_TOPICS = [t.strip() for t in env("TLDR_TOPICS", "ai,tech").split(",") if t.
 MODEL = env("GEMINI_MODEL", "gemini-3.5-flash-lite")
 VOICE = env("TTS_VOICE", "en-US-AndrewNeural")
 RATE = env("TTS_RATE", "+0%")
+GEMINI_TTS_MODEL = env("GEMINI_TTS_MODEL", "gemini-3.8-flash-lite-tts")
+GEMINI_TTS_VOICE = env("GEMINI_TTS_VOICE", "Charon")
 TARGET_MINUTES = int(env("TARGET_MINUTES", "12"))
 KEEP_EPISODES = int(env("KEEP_EPISODES", "14"))
 BASE_URL = env("BASE_URL", "").rstrip("/")
@@ -455,24 +457,111 @@ def write_script(prompt):
 
 
 # --------------------------------------------------------------------------
-# Audio (edge-tts is free; gTTS is the emergency fallback)
+# Audio (edge-tts -> Gemini TTS -> gTTS emergency fallback)
 # --------------------------------------------------------------------------
 
 
 async def _edge(text, path):
     import edge_tts
-    await edge_tts.Communicate(text, VOICE, rate=RATE).save(str(path))
+    await asyncio.wait_for(edge_tts.Communicate(text, VOICE, rate=RATE).save(str(path)), timeout=45)
+
+
+def _chunk_text(text, max_chars=1600):
+    chunks, cur = [], []
+    cur_len = 0
+    for para in [p.strip() for p in text.split("\n\n") if p.strip()]:
+        if cur and cur_len + len(para) + 2 > max_chars:
+            chunks.append("\n\n".join(cur))
+            cur, cur_len = [para], len(para)
+        else:
+            cur.append(para)
+            cur_len += len(para) + 2
+    if cur:
+        chunks.append("\n\n".join(cur))
+    return chunks
+
+
+def _gemini_tts(text, path):
+    import io
+    import shutil
+    import subprocess
+    import wave
+    from google import genai
+    from google.genai import types
+
+    api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY not set for Gemini TTS")
+    if not shutil.which("ffmpeg"):
+        raise RuntimeError("ffmpeg not found on PATH for Gemini TTS MP3 encoding")
+
+    client = genai.Client(api_key=api_key)
+    chunks = _chunk_text(text, max_chars=1600)
+    pcm_parts = []
+    params = (1, 2, 24000)  # nchannels, sampwidth, framerate
+
+    for idx, chunk in enumerate(chunks, 1):
+        log(f"Gemini TTS chunk {idx}/{len(chunks)} ({len(chunk)} chars)...")
+        resp = client.models.generate_content(
+            model=GEMINI_TTS_MODEL,
+            contents=f"Read the following podcast segment naturally and warmly at a steady morning-host pace:\n\n{chunk}",
+            config=types.GenerateContentConfig(
+                response_modalities=["AUDIO"],
+                speech_config=types.SpeechConfig(
+                    voice_config=types.VoiceConfig(
+                        prebuilt_voice_config=types.PrebuiltVoiceConfig(
+                            voice_name=GEMINI_TTS_VOICE,
+                        )
+                    )
+                ),
+            ),
+        )
+        audio_bytes = None
+        for part in resp.candidates[0].content.parts:
+            if getattr(part, "inline_data", None) and part.inline_data.data:
+                audio_bytes = part.inline_data.data
+                break
+        if not audio_bytes:
+            raise RuntimeError(f"Gemini TTS returned no audio for chunk {idx}")
+        if audio_bytes[:4] == b"RIFF":
+            with wave.open(io.BytesIO(audio_bytes), "rb") as wf:
+                params = (wf.getnchannels(), wf.getsampwidth(), wf.getframerate())
+                pcm_parts.append(wf.readframes(wf.getnframes()))
+        else:
+            pcm_parts.append(audio_bytes)
+
+    wav_path = path.with_suffix(".wav")
+    try:
+        with wave.open(str(wav_path), "wb") as out_wf:
+            out_wf.setnchannels(params[0])
+            out_wf.setsampwidth(params[1])
+            out_wf.setframerate(params[2])
+            for pcm in pcm_parts:
+                out_wf.writeframes(pcm)
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav_path), "-codec:a", "libmp3lame", "-qscale:a", "4", str(path)],
+            check=True,
+        )
+    finally:
+        wav_path.unlink(missing_ok=True)
 
 
 def synthesize(text, path):
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             asyncio.run(_edge(text, path))
             if path.exists() and path.stat().st_size > 20000:
                 return "edge-tts"
         except Exception as exc:  # noqa: BLE001
             log(f"edge-tts attempt {attempt + 1} failed: {exc}")
-        time.sleep(5 * (attempt + 1))
+        time.sleep(3)
+    try:
+        log("Trying Gemini TTS...")
+        _gemini_tts(text, path)
+        if path.exists() and path.stat().st_size > 20000:
+            return f"gemini-tts ({GEMINI_TTS_VOICE})"
+    except Exception as exc:  # noqa: BLE001
+        log(f"Gemini TTS failed: {exc}")
     log("Falling back to gTTS (less natural voice).")
     from gtts import gTTS
     gTTS(text, lang="en", tld="com").save(str(path))
