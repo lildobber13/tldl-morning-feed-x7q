@@ -1,6 +1,24 @@
 {
   "episodes": [
     {
+      "date": "2026-12-21",
+      "title": "AI Agents and Cloudability Leadership",
+      "summary": "Good morning, Zach. It is Monday, December 21st, and you are officially surviving right up to the final stretch of the year. If you have ever wondered what happens when your coffee pot gains sentience, I spent the early hours of this morning negotiating a truce with mine, but it stubbornly insisted...",
+      "notes_html": "<p><b>Weather:</b> high 40F, low 32F, overcast.</p><h3>TLDR TECH (2026-12-21)</h3><ul><li><a href=\"https://tej.as/blog/who-controls-ai\">Who Controls AI?</a></li><li><a href=\"https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals\">OpenAI Halts Experimental AI After Agents Pursue Own Goals</a></li><li><a href=\"https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming\">Amazon's Robot Built For Household Chores Is Clumsy But Charming</a></li><li><a href=\"https://snscratchpad.com/posts/the-asymmetry-of-fire/\">The asymmetry of fire and new physics of cyber</a></li><li><a href=\"https://lethain.com/eval-eng-perf-2026/\">Has evaluating engineering performance changed in 2026?</a></li><li><a href=\"https://github.com/anthropics/rattle\">Rattle</a></li><li><a href=\"https://livingmechanisms.com/blog/piaf-in-shenzhen/\">My first hardware project in Shenzhen</a></li><li><a href=\"https://news.ycombinator.com/item\">Ask HN: What are your predictions for 2027? (Hacker News Thread)</a></li><li><a href=\"https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents\">How to influence your coworker's agents</a></li><li><a href=\"https://www.alexhyett.com/newsletter/smart-engineers-are-going-to-be-needed\">Smart engineers are going to be needed</a></li><li><a href=\"https://www.natemeyvis.com/fictional-software/\">Fictional software</a></li><li><a href=\"https://blog.luap.info/llms-wont-kill-saas-or-developers.html\">LLMs Won't Kill SaaS. Or Developers</a></li><li><a href=\"https://addyo.substack.com/p/testing-for-coding-agents\">Testing for coding agents</a></li><li><a href=\"https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\">It's already too late</a></li></ul><h3>IBM</h3><ul><li><a href=\"https://www.ibm.com/new/announcements/ibm-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-and-ai-financial-management-tools\">IBM Named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud and AI Financial Management Tools</a></li></ul>",
+      "file": "episodes/2026-12-21.mp3",
+      "bytes": 3640772,
+      "seconds": 394,
+      "published": "2026-12-21T06:46:15.589181-05:00",
+      "opening": "Good morning, Zach. It is Monday, December 21st, and you are officially surviving right up to the final stretch of the year. If you have ever wondered what happens when your coffee pot gains sentience",
+      "closing": "That is your stack for today, Zach. Keep the jacket on for that overcast Auburn Hills air, enjoy the start of your work week, and my small wish for you today is that your own digital tools stay comple",
+      "picks": {
+        "greeting": "Open playful, with a light, harmless running joke that you invent on the spot.",
+        "tone": "upbeat and warm",
+        "transition": "Move between stories the way a person would, with natural connective phrases, never a numbered list.",
+        "signoff": "End with a short, warm send-off and one small wish for the day."
+      }
+    },
+    {
       "date": "2026-12-20",
       "title": "Quiet Sunday Briefing and Tech Waves",
       "summary": "Good morning, Zach. Let us ease into this Sunday with a quiet briefing, just a steady look at what is happening around us before the week ahead starts pulling at your sleeve. \n\nLet us start right outside your window in Auburn Hills. Today is going to be completely overcast from start to finish....",
@@ -233,28 +251,10 @@
         "transition": "Lead each story with why it matters, then the facts.",
         "signoff": "End with a one-line recap of the single thing worth remembering today."
       }
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Revenue Stars, Quantum Clocks, and Wind",
-      "summary": "Morning, Zach. I've had my coffee, I've read everything twice, and I'm in the generous mood of someone who doesn't have to be anywhere yet. Settle in. It's Monday, December 7th, this is T L D L, and we're going to ease into the week together.\n\nLet's start outside, because it's the part you can...",
-      "notes_html": "<p><b>Weather:</b> high 46F, low 32F, overcast.</p><h3>TLDR TECH (2026-12-07)</h3><ul><li><a href=\"https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo\">OpenAI Tells Staff to Target Revenue as \u2018North Star' Before IPO</a></li><li><a href=\"https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement\">Apple Needs to Reinvent iOS for AI, Not Replace the iPhone</a></li><li><a href=\"https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography\">AI Makes Breakthroughs in Cryptography</a></li><li><a href=\"https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/\">The smooth 4d Poincar\u00e9 conjecture is apparently false!</a></li><li><a href=\"https://developer.android.com/blog/posts/the-first-beta-of-android-18\">The first beta of Android 18</a></li><li><a href=\"https://www.michalprzadka.com/blog/factory-worker\">I Am a Factory Worker Now</a></li><li><a href=\"https://felixrieseberg.com/the-slop-machine-is-a-great-editor/\">The slop machine is a great editor</a></li><li><a href=\"https://snscratchpad.com/posts/two-frontiers-of-intelligence/\">The Two Frontiers of Intelligence</a></li><li><a href=\"https://www.potluria.com/blog/local-models-are-good-enough-now\">Local models are good enough now</a></li><li><a href=\"https://lethain.com/security-strategy/\">Approaching security as risks accelerate</a></li><li><a href=\"https://danicat.dev/posts/the-death-and-rebirth-of-mcp/\">The Death and Rebirth of MCP</a></li><li><a href=\"https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/\">Chrome will stop trusting popular HTTPS certificates in March</a></li><li><a href=\"https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645\">Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls</a></li><li><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></li></ul><h3>IBM</h3><ul><li><a href=\"https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today\">IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today</a></li></ul>",
-      "file": "episodes/2026-12-07.mp3",
-      "bytes": 3416256,
-      "seconds": 569,
-      "published": "2026-12-07T06:45:33.331697-05:00",
-      "opening": "Morning, Zach. I've had my coffee, I've read everything twice, and I'm in the generous mood of someone who doesn't have to be anywhere yet. Settle in. It's Monday, December 7th, this is T L D L, and w",
-      "closing": "That's the stack, Zach. Wear the real coat, because that wind has opinions. My small wish for you today is one quiet minute in that clear midday sky, with the sun doing its best. Talk tomorrow.",
-      "picks": {
-        "greeting": "Open like a friend who has already had coffee and is easing you into the day.",
-        "tone": "conversational and gently sarcastic",
-        "transition": "Use short reactions between stories (a quick opinion, a question, a raised eyebrow) as transitions.",
-        "signoff": "End with a short, warm send-off and one small wish for the day."
-      }
     }
   ],
   "tldr_used": {
     "ai": "2026-12-18",
-    "tech": "2026-12-20"
+    "tech": "2026-12-21"
   }
 }
