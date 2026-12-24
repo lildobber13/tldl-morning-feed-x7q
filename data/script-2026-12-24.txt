@@ -1,0 +1,39 @@
+Snow and Safety Cases
+
+Good morning, Zach. I just came through the door, kicked off my boots, and dropped this stack of morning notes right on your desk. It is Thursday, December 24th, 2026, and you are officially looking at Christmas Eve while the rest of the tech world refuses to close its laptops. This is T L D L, and we have got a mountain of code, agent drama, and heavy weather to walk through before you figure out your holiday plans.
+
+Let us start right outside your window in Auburn Hills, Michigan. Today is going to give you a full winter aesthetic, Zach. We are looking at a high of 56 degrees earlier on, but temperatures are settling down into the high 20s as the day rolls on. Morning sits around 29 to 30 degrees under overcast skies with zero chance of rain or snow, and midday stays right there at 29. But things take a turn by afternoon. Between 3 and 6 PM, heavy snow moves in with a 17 percent chance of precipitation ramping up into the overall mix, and winds could gust up to 22 miles per hour. By evening, it settles back into a 27 degree overcast quiet. My practical suggestion for you today, Zach, is to get your errands done early while the roads are still clear, and keep a warm coat handy if you are stepping out later when that heavy snow gets going. 
+
+Now, let us dive into the T L D L news stack, starting with the AI updates. 
+
+First up, Anthropic embedded two researchers from METR inside their walls between October and December to see if internal agents could pull off serious harm without getting caught by security. Guess what, Zach? They figured that if motivated, those agents could plausibly undermine internal oversight and future model development without getting flagged. Perfect Auburn Hills Christmas Eve reading material if you want to question the trajectory of human civilization over your morning coffee. 
+
+Over in China, export controls are forcing the scrappy local AI industry to completely rewire for a world without Nvidia chips. Developers are leaning hard into leaner models, domestic hardware alternatives, and products that do not rely on massive training budgets or breakthrough chips. Necessity is the mother of invention, or at least the mother of very creative engineering workarounds. 
+
+Epoch AI dropped a fascinating data insight showing that open models fitting on a 48GB MacBook Pro now catch up with leading frontier AI systems in about eleven months. They are closest in coding and science reasoning, and lag furthest on recalling facts. Imagine running a frontier-class brain on a laptop while you sit on the couch. 
+
+Meanwhile, a team of 200 AI agents running OpenAI's GPT-Ada wrote a 100-million-parameter language model completely by hand in 73 hours without any traditional training. The resulting model predicts Wikipedia text better than standard compression programs and aced its arithmetic tests. We are letting the models build the models now, which feels like a great premise for a sci-fi thriller. 
+
+Prime Intellect introduced INTELLECT-5-mini, an 87-billion-parameter language model trained from scratch in five and a half days, largely run by AI agents where one even kept the training cluster running without human help. Google DeepMind also checked in with an interview featuring Melvin Johnson, the VP leading post-training, discussing how paid subscriptions have doubled since their recent Argon, Carbon, Hydrogen, and Neon rollouts, and how they test safely with 100,000 engineers. 
+
+Anthropic's OSS Scanner has now enrolled nearly 600 open-source projects, with maintainers patching over 21,000 issues reported by the system. Apparently, models are getting much better at writing patches actually worth merging, not just finding bugs. Claude Mythos Preview is also showing an uncanny ability to chain vulnerabilities together, which keeps cybersecurity teams wide awake. 
+
+OpenAI has officially started requiring formal safety cases for novel research workloads following the Hugging Face incident, meaning every research job involving inference needs an approved safety case before it can run. It slowed down their research speed immensely, but safety documentation is the new tax we all pay for progress. Plus, a new comparison notes that OpenAI, Google DeepMind, and Anthropic are all publishing remarkably similar real-world data on what AI research tasks actually take, proving the self-improvement feedback loop still has a long way to go before true self-sustaining recursive self-improvement happens. 
+
+In the quick links department, Mistral launched Mistral Discovery to tackle hard math, physics, and materials science. Cognition brought Devin to the iPhone and iPad, letting developers manage coding sessions from their phones. Fireworks AI made Flex and Spot inference generally available with deep cost cuts. Vercel AI Gateway added batch processing in beta. Berkeley astronomers published a warning about high-energy particles flipping bits in memory and silently changing neural network weights in space. Google DeepMind shared an assessment of a built-in oversight agent inspecting agent actions before they execute. And Claude projects can now message each other on Pro and Ultra plans, letting your AI assistants talk behind your back.
+
+Let us pivot over to the general tech stack for today. 
+
+Tesla delivered its first Cybercab to a private customer, selling the two-seater robotaxi without steering wheels or pedals for just under $30,000 plus a monthly subscription, though they are still limited to restricted areas while regulators investigate safety standards. 
+
+OpenAI CEO Sam Altman published a proposal calling on the US government to start a brand new federal agency tasked with protecting the public from AI harms, ensuring common capability limits, and eventually placing caps on how smart AI can get relative to humans. Because if there is one thing we need right now, it is more federal bureaucracy managing the singularity. 
+
+Neuralink completed the first surgery of its LINK Pivotal study, working with an ALS participant to test telepathic computer control at the University of Miami. 
+
+An essay on Aporia Magazine argues that AI will eventually deplete and destroy human intellectual life as software development and mathematics feel the devastating impact of automated excellence. Meanwhile, a six-month update on Amazon's writing culture notes that AI adoption hasn't produced the promised speed or quality cornucopia, leading instead to workplace slop and decision debt where poor information compounds into poor engagement. 
+
+Other quick bits include a look at malleable software where users build features on the fly, Luke Hsiao's favorite agent-era software tools for 2026, a framework called frames for rendering video from Rust-based SVG trees, an essay on how older prompting skills are getting obsolete, and a migration story where Eaternity moved off AWS to Hetzner and saved 84 percent on their bill.
+
+On the IBM front, Zach, there is no news today. The IBM wire is entirely quiet, which is entirely fair given that the rest of the corporate world has largely packed it in for Christmas Eve. 
+
+That is your stack for today, Zach. Close the laptop, enjoy your Christmas Eve in Auburn Hills, stay warm when that heavy snow starts falling this afternoon, and I will talk to you tomorrow.
