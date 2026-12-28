@@ -1,6 +1,24 @@
 {
   "episodes": [
     {
+      "date": "2026-12-28",
+      "title": "AI Loop Models And Software Evolution",
+      "summary": "If you are watching the big labs race toward artificial general intelligence, the latest news shows that SpaceXSI is already pushing hard to train a massive three point six trillion looped model in just twenty days. Good morning, Zach. Let us get your Monday started right here in Auburn Hills with...",
+      "notes_html": "<p><b>Weather:</b> high 38F, low 31F, overcast.</p><h3>TLDR AI (2026-12-28)</h3><ul><li><a href=\"https://threadreaderapp.com/thread/2136222634945790377.html\">We decided to go with the 1.8T looped model for Grok 4.8</a></li><li><a href=\"https://www.calcalistech.com/ctechnews/article/j6x196lwk\">Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch</a></li><li><a href=\"https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god\">AI Systems Are Speeding Up Algorithm Discovery</a></li><li><a href=\"https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual\">Dec 20-23, 2026: Business as usual</a></li><li><a href=\"https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem\">Llama's Activations Reveal Answers It Denies Knowing</a></li><li><a href=\"https://latent.space/p/goodfire-2/\">Do AI Models Know When They're Cheating?</a></li><li><a href=\"https://github.com/anomalyco/bloodshot\">Bloodshot</a></li><li><a href=\"https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3\">Recreating OpenAI's EIM-1 Incident With GPT-6.3 Astra and Claude Opus 5.6</a></li><li><a href=\"https://ideas.imbue.com/p/who-does-your-ai-serve\">Who does your AI serve?</a></li><li><a href=\"https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/\">Pulling Up the Ladder, Locking Down the Future</a></li><li><a href=\"https://2027-predictions-from-x-wvdd.pages.grok.bot/\">2027 predictions from VCs and founders on X</a></li><li><a href=\"https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway\">Auto Routing Now Available on Vercel AI Gateway</a></li><li><a href=\"https://arcprize.org/arc-agi/3\">ARC-AGI-3</a></li><li><a href=\"https://threadreaderapp.com/thread/2136543791209455758.html\">Anthropic Employee Confirms Opus 5.6 Overcaution</a></li><li><a href=\"https://developer.ant-ling.com/en/blogs/ling-3.3-flash\">Ant Group's Ling-3.3-flash</a></li><li><a href=\"https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/\">Google testers spot Gemini 4 Neon routing and Hydrogen Fast</a></li></ul><h3>TLDR TECH (2026-12-28)</h3><ul><li><a href=\"https://www.thekeyword.co/news/amazon-meta-openai-agent-talks\">Amazon Is Discussing AI Shopping Deals With Meta and OpenAI</a></li><li><a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers\">Nvidia plans to become a frontier model company</a></li><li><a href=\"https://snscratchpad.com/posts/a-golden-age-for-the-living/\">A Golden Age for the Living</a></li><li><a href=\"https://centuryofbio.com/p/what-if\">What If Everything Goes Right?</a></li><li><a href=\"https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/\">Managers, here's why you should still hire human engineers</a></li><li><a href=\"https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2/\">Cognitive-Adaptive UIs</a></li><li><a href=\"https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era\">End Of An Era</a></li><li><a href=\"https://www.il.moi/going-slow-vs-going-fast/\">Going slow vs going fast</a></li><li><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></li><li><a href=\"https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027\">25 Things AI won't do in 2027</a></li><li><a href=\"https://threadreaderapp.com/thread/2136994379936256395.html\">From Billionaire, To Broke</a></li><li><a href=\"https://stevekrouse.com/fabric\">Fabric</a></li><li><a href=\"https://www.coryzue.com/writing/the-end-of-an-era/\">The end of an era</a></li></ul>",
+      "file": "episodes/2026-12-28.mp3",
+      "bytes": 2665796,
+      "seconds": 283,
+      "published": "2026-12-28T09:43:53.201295-05:00",
+      "opening": "If you are watching the big labs race toward artificial general intelligence, the latest news shows that SpaceXSI is already pushing hard to train a massive three point six trillion looped model in ju",
+      "closing": "That is your stack for today, Zach. Grab that fresh coffee, enjoy your Monday in Auburn Hills, and my small wish for you today is that your week kicks off with absolute clarity and zero friction. I wi",
+      "picks": {
+        "greeting": "Open with a one-line teaser of the most interesting story, then greet him properly.",
+        "tone": "calm and focused",
+        "transition": "Use short reactions between stories (a quick opinion, a question, a raised eyebrow) as transitions.",
+        "signoff": "End with a short, warm send-off and one small wish for the day."
+      }
+    },
+    {
       "date": "2026-12-27",
       "title": "Sunday Tech Briefing and Agent Control",
       "summary": "Good morning, Zach. Let us ease into this Sunday morning together. I have already poured a fresh cup, the house is quiet, and we have got a solid stack of notes to walk through before the rest of the world wakes up and starts pulling you in a dozen directions. \n\nBefore we dive into the tech stack,...",
@@ -233,28 +251,10 @@
         "transition": "Group related stories into themes and connect them, then handle one-offs quickly.",
         "signoff": "End with a one-line recap of the single thing worth remembering today."
       }
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Snow Day Briefing, Plus a Quantum Forecast",
-      "summary": "Good morning, Zach. Here's where things stand. It's Monday, December 14th, this is T L D L, and there's a fair amount to cover, starting with the sky, because the sky has plans.\n\nToday is a snow day, and I mean a real one. The high is only 37 and the low is 30, so we're hovering right around...",
-      "notes_html": "<p><b>Weather:</b> high 37F, low 30F, heavy snow.</p><h3>TLDR TECH (2026-12-14)</h3><ul><li><a href=\"https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9\">OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push</a></li><li><a href=\"https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking\">Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday</a></li><li><a href=\"https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html\">Amazon's Fauna wants to build \u2018robots for everyone.' Its humanoids still have a way to go</a></li><li><a href=\"https://scottaaronson.blog/\">The Superhuman Era in Quantum Computing Theory</a></li><li><a href=\"https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/\">A Language For Nobody</a></li><li><a href=\"https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/\">AI cyberattacks will be good for software engineers</a></li><li><a href=\"https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa\">The World's Hardest Math Class Has a Brutal New Problem\u2014and AI Can't Solve It</a></li><li><a href=\"https://michaelrbock.com/most/\">The most interesting question in the world right now</a></li><li><a href=\"https://portablemarkdown.com/\">Portable Markdown (Website)</a></li><li><a href=\"https://safe-c-project.github.io/\">Memory safe C and C++ (Website)</a></li><li><a href=\"https://www.isambrooks.com/p/ais-unused-gigawatts\">AI's Unused Gigawatts</a></li><li><a href=\"https://genaipod.substack.com/p/migration-factory\">How long does a Rust rewrite take with AI?</a></li><li><a href=\"https://lethain.com/everything-that-hasnt-changed/\">Everything that hasn't changed</a></li><li><a href=\"https://science.caseyhandmer.com/alzheimers/\">I found dozens of re-used images in Alzheimer's papers</a></li></ul><h3>IBM</h3><ul><li><a href=\"https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade\">IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade</a></li><li><a href=\"https://newsroom.ibm.com/2026-12-10-ibm-and-red-hat-remediate-more-than-1,000-previously-unknown-vulnerabilities-in-push-to-secure-open-source-software\">IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software</a></li></ul>",
-      "file": "episodes/2026-12-14.mp3",
-      "bytes": 3900816,
-      "seconds": 650,
-      "published": "2026-12-14T06:45:31.697296-05:00",
-      "opening": "Good morning, Zach. Here's where things stand. It's Monday, December 14th, this is T L D L, and there's a fair amount to cover, starting with the sky, because the sky has plans.",
-      "closing": "That's the show, Zach. Take the extra time on the roads, wear the boots, and keep the umbrella at home, because that's not going to be the right tool for this job. Here's your closing joke. The foreca",
-      "picks": {
-        "greeting": "Open calm and understated, like a trusted chief of staff giving a quiet briefing.",
-        "tone": "curious and enthusiastic",
-        "transition": "Lead each story with why it matters, then the facts.",
-        "signoff": "End with a light joke and a sign-off."
-      }
     }
   ],
   "tldr_used": {
-    "ai": "2026-12-25",
-    "tech": "2026-12-27"
+    "ai": "2026-12-28",
+    "tech": "2026-12-28"
   }
 }
