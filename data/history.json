@@ -1,6 +1,24 @@
 {
   "episodes": [
     {
+      "date": "2026-12-29",
+      "title": "Overcast Skies and Autonomous Diffs",
+      "summary": "There is something inherently philosophical about waking up on a Tuesday in late December, knowing full well that nobody is actually working, yet the internet is still pretending to collapse under the weight of artificial general intelligence. Good morning, Zach. Let us ease into this Tuesday...",
+      "notes_html": "<p><b>Weather:</b> high 41F, low 28F, overcast.</p><h3>TLDR TECH (2026-12-29)</h3><ul><li><a href=\"https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/\">OpenAI adds iPhone and iPad app previews to Codex Cloud</a></li><li><a href=\"https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\">Anthropic under fire for hoovering up metadata on Claude users</a></li><li><a href=\"https://www.bloomberg.com/opinion/articles/2026-12-28/the-race-to-the-moon-is-a-national-security-imperative\">The US Can't Afford To Lose the Race to the Moon</a></li><li><a href=\"https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb\">China Has Edge Over US as It Races to Bring Robots to Battlefield</a></li><li><a href=\"https://www.source.dev/journal/beyond-the-git-bottleneck\">Beyond the Git bottleneck: scaling Git on any server</a></li><li><a href=\"https://flaviocopes.com/issues-only/\">Why open source repos are closing pull requests</a></li><li><a href=\"https://kevinkelly.substack.com/p/ridiculous-predictions\">Ridiculous Predictions</a></li><li><a href=\"https://www.yanirnulman.com/humane\">Humane</a></li><li><a href=\"https://dynomight.net/feed-readers/\">Why people don't use RSS readers</a></li><li><a href=\"https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers\">Google's rigged plan for rivals, publishers, and itself</a></li><li><a href=\"https://ashe.ai/blog/on-the-strangeness/\">A techno-optimist's musings ahead of 2027</a></li><li><a href=\"https://danni763618.typeform.com/to/oJ5zfSvi\">TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)</a></li><li><a href=\"https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a\">AI's Impact on Jobs Is Becoming Clearer</a></li><li><a href=\"https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks\">Amazon Makeshift Delivery Hubs Bring \u2018Chaos' to NYC Sidewalks</a></li><li><a href=\"https://blog.alexmaccaw.com/the-ai-is-here/\">The AI is here</a></li></ul>",
+      "file": "episodes/2026-12-29.mp3",
+      "bytes": 2446844,
+      "seconds": 266,
+      "published": "2026-12-29T06:45:54.188955-05:00",
+      "opening": "There is something inherently philosophical about waking up on a Tuesday in late December, knowing full well that nobody is actually working, yet the internet is still pretending to collapse under the",
+      "closing": "That is your stack for today, Zach. Enjoy your Tuesday in Auburn Hills, keep that jacket handy for the overcast chill, and here is your closing thought for the morning. Why do AI models make terrible ",
+      "picks": {
+        "greeting": "Open with a short, wry observation about the day of the week or the date, then say good morning.",
+        "tone": "dry and witty",
+        "transition": "Group related stories into themes and connect them, then handle one-offs quickly.",
+        "signoff": "End with a light joke and a sign-off."
+      }
+    },
+    {
       "date": "2026-12-28",
       "title": "AI Loop Models And Software Evolution",
       "summary": "If you are watching the big labs race toward artificial general intelligence, the latest news shows that SpaceXSI is already pushing hard to train a massive three point six trillion looped model in just twenty days. Good morning, Zach. Let us get your Monday started right here in Auburn Hills with...",
@@ -233,28 +251,10 @@
         "transition": "Group related stories into themes and connect them, then handle one-offs quickly.",
         "signoff": "End quietly and briefly, like closing a laptop."
       }
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Goals Beat Scripts and Snow Is Coming",
-      "summary": "Tuesday. The day of the week that never gets a nickname, it just quietly does the work while Monday takes the blame. Good morning, Zach. It's December 15th, this is T L D L, and we've got snow to talk about and a stack of AI news to get through.\n\nLet's start outside. Today's forecast for Auburn...",
-      "notes_html": "<p><b>Weather:</b> high 32F, low 27F, heavy snow.</p><h3>TLDR AI (2026-12-14)</h3><ul><li><a href=\"https://openai.com/index/introducing-gpt-6-3-astra\">Introducing GPT-6.3 Astra</a></li><li><a href=\"https://thinkingmachines.ai/news/inkling-2-mini-base/\">Inkling 2 Mini Base</a></li><li><a href=\"https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model\">Can You Recover a Base Model From Its Chat Model?</a></li><li><a href=\"https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent\">The Superpowers plugin is probably making your AI coding agent worse</a></li><li><a href=\"https://research.meta.ai/blog/psival\">PSIVal: Measuring Personal Superintelligence Over Long Horizons</a></li><li><a href=\"https://www.fermionresearch.com/research/phonon-nano/\">Introducing Phonon Nano</a></li><li><a href=\"https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\">OpenAI Presents a Proposed Proof of the ABC Conjecture</a></li><li><a href=\"https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/\">Introducing Clef 2: our most accurate decision model, now on Workers AI</a></li><li><a href=\"https://www.danshapiro.com/blog/2026/12/search-smuggling/\">Search Smuggling: How Your AI Rigs Its Research to Prove Its Point</a></li><li><a href=\"https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\">Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act</a></li><li><a href=\"https://cryptography-letter.ai/\">A Statement from Cryptography Researchers</a></li><li><a href=\"https://openface.co/\">OpenFace (Website)</a></li><li><a href=\"https://ispcol.potaroo.net/2026-12/bdn.html\">Big Dumb Networks</a></li><li><a href=\"https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10/\">Beyond tokens per second: Qwen4-35B-A3B on a GB10</a></li><li><a href=\"https://unemploymentlabs.com/checkpoint-forensics-2\">Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs</a></li><li><a href=\"https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim\">LLM Citations: The API Guarantees the Pointer, Not the Claim</a></li></ul><h3>TLDR TECH (2026-12-15)</h3><ul><li><a href=\"https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/\">OpenAI's Skydive offers high-speed voice-controlled computer use</a></li><li><a href=\"https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241\">Google Unveils Redesigned Personal Agent for Gemini</a></li><li><a href=\"https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/\">The looming shortage of astronaut transportation is no longer theoretical</a></li><li><a href=\"https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths\">Chromatography for Rare Earths</a></li><li><a href=\"https://rfd.shared.oxide.computer/rfd/0801\">Technical Review at Oxide</a></li><li><a href=\"https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0\">GPUI Kit 1.0.0</a></li><li><a href=\"https://news.ycombinator.com/item\">Ask HN: How do you deal with AI anxiety? (Hacker News Thread)</a></li><li><a href=\"https://stratechery.com/2026/ai-computers/\">AI Computers</a></li><li><a href=\"https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai\">Why Is It So Hard to Build a Company in the Era of AI?</a></li><li><a href=\"https://kevinkelly.substack.com/p/tokens-as-commodities\">Tokens as Commodities</a></li><li><a href=\"https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/\">Your Postmortems Are Your Best Eval Set</a></li><li><a href=\"https://docs.google.com/document/d/1K9_Ng7fDzeHeIVLpCgAPODJBbWodgcXoJk3TdWjTo8E/edit\">Intelligence Disrupts Every Industry, Especially Its Own</a></li><li><a href=\"https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2\">Apple Delays Two AI Features for Watches Designed to Listen In on Conversations</a></li><li><a href=\"https://jonathannen.com/principles-of-loop-engineering/\">Principles of Loop Engineering</a></li></ul>",
-      "file": "episodes/2026-12-15.mp3",
-      "bytes": 4301568,
-      "seconds": 716,
-      "published": "2026-12-15T06:45:37.371997-05:00",
-      "opening": "Tuesday. The day of the week that never gets a nickname, it just quietly does the work while Monday takes the blame. Good morning, Zach. It's December 15th, this is T L D L, and we've got snow to talk",
-      "closing": "That's the show, Zach. Warm coat, boots, a little extra time on the road, and keep an eye on that snow. The one thing worth remembering today: with strong AI models, give them the goal and not a scrip",
-      "picks": {
-        "greeting": "Open with a short, wry observation about the day of the week or the date, then say good morning.",
-        "tone": "upbeat and warm",
-        "transition": "Group related stories into themes and connect them, then handle one-offs quickly.",
-        "signoff": "End with a one-line recap of the single thing worth remembering today."
-      }
     }
   ],
   "tldr_used": {
     "ai": "2026-12-28",
-    "tech": "2026-12-28"
+    "tech": "2026-12-29"
   }
 }
